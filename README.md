@@ -3,9 +3,9 @@
 
 In order to play the game, download the "PlayGrave.zip" file.
 
-Controls
-Move Left - A
-Move Right - D
-Roll - K
-Attack - J
+Controls:
+Move Left - A,
+Move Right - D,
+Roll - K,
+Attack - J,
 Restart - R
