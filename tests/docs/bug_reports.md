@@ -1,0 +1,3 @@
+1. **BUG-01:** HP bar overflow when levelling up (`hp += max_hp` instead of `hp = max_hp` in `o_experience`) — Status: `Fixed`.
+
+2. **BUG-02 (boundary condition defect in `o_enemy_parent/Step_2.gml`):** The enemy death check is written as `if hp < 0` (strictly less than zero), whereas in `o_hitbox`, a kill is registered when `other.hp <= 0`. If an enemy takes exactly enough damage to reach `hp == 0`, the `kills` counter increases, but the enemy does not switch to `state = "death"` and does not drop any experience orbs. 
