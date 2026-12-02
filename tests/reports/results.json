@@ -1,8 +1,197 @@
 {
-  "run_id": "2026-11-29T23-45-00",
-  "engine": "GameMaker",
-  "summary": { "total": 10, "passed": 9, "failed": 1, "duration_ms": 1420 },
-  "cases": [
-    { "id": "TC-07", "name": "Level up HP restore", "status": "PASS", "duration_ms": 18, "details": "hp=30, max_hp=30" }
-  ]
+  "project":"Grave",
+  "engine":"GameMaker 2026.1.0.28",
+  "run_timestamp":"02.12.2026 17:08:00",
+  "output_path":"C:\\Users\\Acer\\AppData\\Local\\Grave\\results.json",
+  "summary":{
+    "pass_rate":60.0,
+    "total":10.0,
+    "passed":6.0,
+    "failed":4.0
+  },
+  "cases":[
+    {
+      "id":"TC-01",
+      "status":"FAIL",
+      "name":"Player movement & wall collision",
+      "category":"Movement",
+      "details":"Player stopped before wall collider",
+      "duration_ms":0.35699999999999998
+    },
+    {
+      "id":"TC-02",
+      "status":"FAIL",
+      "name":"Roll state & crow attack immunity",
+      "category":"Combat",
+      "details":"Crow attacked flag during roll mismatch (expected: 0, actual: 1)",
+      "duration_ms":0.215
+    },
+    {
+      "id":"TC-03",
+      "status":"PASS",
+      "name":"Three-hit combo state & frame windows",
+      "category":"Combat",
+      "details":"Combo frame window [2..4] and damage escalation (5 -> 8) verified",
+      "duration_ms":0.13400000000000001
+    },
+    {
+      "id":"TC-04",
+      "status":"FAIL",
+      "name":"Hitbox single-hit deduplication & knockback",
+      "category":"Combat",
+      "details":"Self-damage prevented mismatch (expected: 25, actual: 20)",
+      "duration_ms":0.436
+    },
+    {
+      "id":"TC-05",
+      "status":"FAIL",
+      "name":"Knight AI chase & attack distance threshold",
+      "category":"AI",
+      "details":"Knight faces left toward player mismatch (expected: -1, actual: 1)",
+      "duration_ms":0.154
+    },
+    {
+      "id":"TC-06",
+      "status":"PASS",
+      "name":"Enemy death, kill counter & XP drop",
+      "category":"Progression",
+      "details":"Lethal hit incremented kills to 1 and dropped 2 XP orbs",
+      "duration_ms":0.28799999999999998
+    },
+    {
+      "id":"TC-07",
+      "status":"PASS",
+      "name":"Experience orb attraction & level-up HP restore",
+      "category":"Progression",
+      "details":"Level up 1->2 restored HP to 30\/30 and carried 1 overflow XP",
+      "duration_ms":0.14699999999999999
+    },
+    {
+      "id":"TC-08",
+      "status":"PASS",
+      "name":"Dynamic enemy spawner & active enemy cap",
+      "category":"Balance",
+      "details":"Spawner respected 0-kill idle rule and <= 6 active enemy cap",
+      "duration_ms":0.096000000000000002
+    },
+    {
+      "id":"TC-09",
+      "status":"PASS",
+      "name":"HUD health bar ratio & null-player safety",
+      "category":"UI",
+      "details":"HUD width scaling verified across full (198px), damaged (79px), and level-up",
+      "duration_ms":0.040000000000000001
+    },
+    {
+      "id":"TC-10",
+      "status":"PASS",
+      "name":"Player death, save.ini persistence & highscore",
+      "category":"Persistence",
+      "details":"Death spawned 10 bones and updated Highscore 3 -> 7",
+      "duration_ms":6.5510000000000002
+    }
+  ],
+  "telemetry":{
+    "progression":[
+      {
+        "strength":25.0,
+        "level":1.0,
+        "max_xp":10.0,
+        "max_hp":25.0
+      },
+      {
+        "strength":30.0,
+        "level":2.0,
+        "max_xp":20.0,
+        "max_hp":30.0
+      },
+      {
+        "strength":35.0,
+        "level":3.0,
+        "max_xp":40.0,
+        "max_hp":35.0
+      },
+      {
+        "strength":40.0,
+        "level":4.0,
+        "max_xp":80.0,
+        "max_hp":40.0
+      },
+      {
+        "strength":45.0,
+        "level":5.0,
+        "max_xp":160.0,
+        "max_hp":45.0
+      },
+      {
+        "strength":50.0,
+        "level":6.0,
+        "max_xp":320.0,
+        "max_hp":50.0
+      }
+    ],
+    "spawner":[
+      {
+        "kills":0.0,
+        "raw_target":0.0,
+        "capped_enemies":0.0
+      },
+      {
+        "kills":4.0,
+        "raw_target":1.0,
+        "capped_enemies":1.0
+      },
+      {
+        "kills":8.0,
+        "raw_target":2.0,
+        "capped_enemies":2.0
+      },
+      {
+        "kills":12.0,
+        "raw_target":3.0,
+        "capped_enemies":3.0
+      },
+      {
+        "kills":16.0,
+        "raw_target":4.0,
+        "capped_enemies":4.0
+      },
+      {
+        "kills":20.0,
+        "raw_target":5.0,
+        "capped_enemies":5.0
+      },
+      {
+        "kills":24.0,
+        "raw_target":6.0,
+        "capped_enemies":6.0
+      },
+      {
+        "kills":28.0,
+        "raw_target":7.0,
+        "capped_enemies":6.0
+      },
+      {
+        "kills":32.0,
+        "raw_target":8.0,
+        "capped_enemies":6.0
+      },
+      {
+        "kills":36.0,
+        "raw_target":9.0,
+        "capped_enemies":6.0
+      },
+      {
+        "kills":40.0,
+        "raw_target":10.0,
+        "capped_enemies":6.0
+      },
+      {
+        "kills":44.0,
+        "raw_target":11.0,
+        "capped_enemies":6.0
+      }
+    ]
+  },
+  "total_duration_ms":11.148
 }

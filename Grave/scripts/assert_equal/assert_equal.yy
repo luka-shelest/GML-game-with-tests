@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"assert_equal",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"assert_equal",
+  "parent":{
+    "name":"Tests",
+    "path":"folders/Tests.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

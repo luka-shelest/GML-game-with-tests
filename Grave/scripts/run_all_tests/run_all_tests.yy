@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"run_all_tests",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"run_all_tests",
+  "parent":{
+    "name":"Tests",
+    "path":"folders/Tests.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
